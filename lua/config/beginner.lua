@@ -108,6 +108,11 @@ All six start Insert mode. Press Esc when finished.]] },
 Use the arrows or h/j/k/l for left/down/up/right in Normal mode.
 w moves to the next word, b goes back. 0 goes to line start, $ to end.
 gg jumps to the top, G to the bottom. Type :42 and Enter to go to line 42.]] },
+  { "View images and PDFs: JPEG, PNG, WebP and more", "Ctrl+P  →  Enter", [[
+Find a file with Ctrl+P or in Explorer and press Enter to preview it in Kitty.
+In a PDF, press j or Right for the next page, k or Left to go back.
+PageDown and PageUp work too. Type 5j to skip forward five pages.
+Press Space b d to close the preview without deleting the file.]] },
   { "Find a file by name", "Ctrl+P", [[
 In the code editor press Ctrl+P. Type part of a file name.
 Use Up/Down to choose a result. Enter opens it; Esc cancels.
