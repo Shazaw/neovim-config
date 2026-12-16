@@ -1,4 +1,4 @@
-# feat: bum-aahh neovim setup for a vibecode slopper
+# bum-aahh neovim setup for a vibecode slopper
 
 A [LazyVim](https://github.com/LazyVim/LazyVim) setup for WSL with the Nordic theme, a searchable beginner guide, and an OpenCode sidebar.
 
